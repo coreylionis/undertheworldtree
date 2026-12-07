@@ -1,12 +1,42 @@
-/*     max-width: 500px; */
+/* Layouts 
+
+This module contains styles for layout formatting on site pages. 
+*/
+
+/*
+For use on all pages which have the banner.
+*/
 .container {
-    margin: 0px clamp(var(--base-spacing), 8vw, var(--wrapper-width)*0.25);
-    width: clamp(var(--wrapper-width)*0.4, 60vw, 2*var(--wrapper-width));
+    margin-left: 0.5vw;
+    padding-left: clamp(var(--base-spacing), 8vw, var(--wrapper-width)*0.25);
+    padding-right: clamp(2*var(--base-spacing), 16vw, var(--wrapper-width)*0.5);
+    padding-bottom: min(70px, 5vw);
+    width: clamp(var(--wrapper-width)*0.4, 99.5vw, 2*var(--wrapper-width));
     font-family: sans-serif;
+}
+
+
+/* Default layout (blog posts) */
+.text {
     background-color: var(--color-text-bg);
+    width: clamp(var(--wrapper-width)*0.4, 98.5vw, 2*var(--wrapper-width));
+    margin-right: 1vw;
+    padding-bottom: min(140px, 10vw);
 }
 
 .heading {
     font-family: DejaVu Sans Mono, monospace;
     color: rgb(234, 193, 105);
+    margin-top: 0px;
+}
+
+/* del Pezzo */
+.clebsch {
+    background-color: var(--color-clebsch-bg);
+    background-image:url("../images/Clebsch27lines_mod7.png"); 
+    background-repeat: no-repeat; 
+    background-origin: content-box;
+    background-attachment: fixed, scroll; 
+    background-position: center; 
+    background-size: contain; 
 }

@@ -1,6 +1,6 @@
 import * as React from "react"
 import { Link } from "gatsby"
-import * as Styles from "./blogNav.module.css"
+import * as Styles from "./navigation.module.css"
 
 
 //note 2: the use of && below ensures we only create navlinks when there's somewhere to go.

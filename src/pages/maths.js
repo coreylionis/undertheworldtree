@@ -6,11 +6,11 @@ import Seo from "../components/seo"
 const MathsIndex = ({location}) => {
     return (
         <Layout location={location} pageTitle="Maths">
-            <p>This is the landing page for the maths part of my website. My notes, blog posts, seminar pages and other maths resources can be accessed from here! </p>
             <nav>
-                    <ul>
+                    <ul style={{listStyleType: "square"}}>
                       <li style={{fontSize: "1.3rem"}}><Link to="./blog" style={{textDecoration: "none", color:"var(--color-links-internal)"}}>Blog</Link></li>
                       <li style={{fontSize: "1.3rem"}}><Link to="./notes" style={{textDecoration: "none", color:"var(--color-links-internal)"}}>Notes</Link></li>
+                      <li style={{fontSize: "1.3rem"}}><Link to="./delpezzoseminar" style={{textDecoration: "none", color:"var(--color-links-internal)"}}>Moduli of Del Pezzo Surfaces Seminar</Link></li>
                     </ul>
             </nav>
         </Layout>

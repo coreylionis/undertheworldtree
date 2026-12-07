@@ -2,14 +2,15 @@ import * as React from "react"
 import { StaticImage } from "gatsby-plugin-image" 
 import Email from "../components/encodeMail"
 import TextWindow from '../components/textWindow'
+import * as Styles from "../components/about.module.css"
 
 /*I could recommend "https://simplystatic.com/tutorials/web-security-best-practices/" if I include a security discussion*/
 
 const AboutContent = () => {
     return (
         <>
-        <div className="textimg-grid about-wrapper">
-                <div className="about-left">
+        <div className={`textimg-grid ${Styles.aboutWrapper}`}>
+                <div className={Styles.aboutLeft}>
                     <p>Corey Lionis holds a Master's degree in pure mathematics from the University of Melbourne. Their mathematical interests span algebraic geometry, geometric representation theory, and mathematical physics. Corey's thesis discusses moduli interpretations of the affine Grassmannian and presents an intepretation of the theory of stacks and torsors. Corey plays piano and violin, and enjoys yoga, cooking and crochet. They are currently living in Canberra. </p>
                     <span style={{fontSize: "0.9rem"}}>Email address: <Email />.</span>
                     <br />

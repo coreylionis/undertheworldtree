@@ -8,6 +8,7 @@
 import * as React from "react"
 import { useStaticQuery, graphql } from "gatsby"
 import { StaticImage } from "gatsby-plugin-image"
+import * as Styles from "../components/bio.module.css"
 
 const Bio = () => {
   const data = useStaticQuery(graphql`
@@ -27,9 +28,9 @@ const Bio = () => {
   //const social = data.site.siteMetadata?.social
 
   return (
-    <div className="bio">
+    <div className={Styles.bio}>
       <StaticImage
-        className="bio-avatar"
+        className={Styles.bioAvatar}
         layout="fixed"
         formats={["auto", "jpg", "webp", "avif"]}
         src="../images/github-profile-picture.jpg"
